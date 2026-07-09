@@ -1,0 +1,17 @@
+{
+  "release_candidate": "example-release-001",
+  "decision": "hold",
+  "open_blockers": [
+    {
+      "id": "BLOCKER-001",
+      "severity": "high",
+      "summary": "Rollback path requires validation"
+    }
+  ],
+  "required_actions": [
+    "Complete rollback test",
+    "Attach smoke test evidence"
+  ],
+  "approver_role": "release-owner",
+  "decision_timestamp_utc": "YYYY-MM-DDTHH:MM:SSZ"
+}
